@@ -1,752 +1,481 @@
 {
-  "updated_at": "22 Dec 2026 00:57 IST",
+  "updated_at": "22 Dec 2026 23:28 IST",
   "leaderboard": [
     {
       "team": "MI",
-      "total": 2953.3,
+      "total": -4654.8,
       "players": [
         {
-          "name": "Shubman Gill",
-          "current": 662.1,
-          "baseline": 337.1,
-          "net": 325.0
-        },
-        {
-          "name": "Sai Sudharsan",
-          "current": 635.7,
-          "baseline": 330.9,
-          "net": 304.8
-        },
-        {
-          "name": "Corbin Bosch",
-          "current": 317.7,
-          "baseline": 86.7,
-          "net": 231.0
-        },
-        {
-          "name": "Jason Holder",
-          "current": 420.1,
-          "baseline": 199.0,
-          "net": 221.1
-        },
-        {
-          "name": "Axar Patel",
-          "current": 532.6,
-          "baseline": 327.1,
-          "net": 205.5
-        },
-        {
-          "name": "Brijesh Sharma",
-          "current": 343.6,
-          "baseline": 163.7,
-          "net": 179.9
-        },
-        {
-          "name": "Rajat Patidar",
-          "current": 542.7,
-          "baseline": 375.8,
-          "net": 166.9
-        },
-        {
-          "name": "Mitchell Starc",
-          "current": 258.3,
-          "baseline": 107.4,
-          "net": 150.9
-        },
-        {
-          "name": "Jos Buttler",
-          "current": 429.1,
-          "baseline": 299.5,
-          "net": 129.6
-        },
-        {
-          "name": "Angkrish Raghuvanshi",
-          "current": 303.4,
-          "baseline": 180.4,
-          "net": 123.0
-        },
-        {
-          "name": "Ravindra Jadeja",
-          "current": 444.3,
-          "baseline": 322.4,
-          "net": 121.9
-        },
-        {
-          "name": "Shivam Dube",
-          "current": 245.3,
-          "baseline": 133.7,
-          "net": 111.6
-        },
-        {
-          "name": "Yuzvendra Chahal",
-          "current": 349.7,
-          "baseline": 242.4,
-          "net": 107.3
-        },
-        {
-          "name": "Suryakumar Yadav",
-          "current": 254.1,
-          "baseline": 172.8,
-          "net": 81.3
-        },
-        {
-          "name": "Salil Arora",
-          "current": 123.8,
-          "baseline": 52.7,
-          "net": 71.1
-        },
-        {
-          "name": "Marco Jansen",
-          "current": 333.6,
-          "baseline": 264.0,
-          "net": 69.6
-        },
-        {
-          "name": "Hardik Pandya",
-          "current": 228.4,
-          "baseline": 159.1,
-          "net": 69.3
-        },
-        {
-          "name": "Tim David",
-          "current": 283.0,
-          "baseline": 220.0,
-          "net": 63.0
+          "name": "Jacob Bethell",
+          "current": 0.0,
+          "baseline": 24.7,
+          "net": -24.7
         },
         {
           "name": "Dewald Brevis",
-          "current": 97.6,
+          "current": 0.0,
           "baseline": 38.1,
-          "net": 59.5
+          "net": -38.1
+        },
+        {
+          "name": "Salil Arora",
+          "current": 0.0,
+          "baseline": 52.7,
+          "net": -52.7
         },
         {
           "name": "Suryansh Shedge",
-          "current": 118.1,
+          "current": 0.0,
           "baseline": 70.9,
-          "net": 47.2
+          "net": -70.9
         },
         {
           "name": "Gurjapneet Singh",
-          "current": 104.8,
+          "current": 0.0,
           "baseline": 71.0,
-          "net": 33.8
+          "net": -71.0
         },
         {
-          "name": "Jacob Bethell",
-          "current": 49.6,
-          "baseline": 24.7,
-          "net": 24.9
+          "name": "Corbin Bosch",
+          "current": 0.0,
+          "baseline": 86.7,
+          "net": -86.7
         },
         {
-          "name": "Rishabh Pant",
-          "current": 235.2,
-          "baseline": 213.9,
-          "net": 21.3
-        },
-        {
-          "name": "Marcus Stoinis",
-          "current": 164.8,
-          "baseline": 146.7,
-          "net": 18.1
+          "name": "Mitchell Starc",
+          "current": 0.0,
+          "baseline": 107.4,
+          "net": -107.4
         },
         {
           "name": "Nicholas Pooran",
-          "current": 130.5,
+          "current": 0.0,
           "baseline": 114.8,
-          "net": 15.7
+          "net": -114.8
+        },
+        {
+          "name": "Shivam Dube",
+          "current": 0.0,
+          "baseline": 133.7,
+          "net": -133.7
+        },
+        {
+          "name": "Marcus Stoinis",
+          "current": 0.0,
+          "baseline": 146.7,
+          "net": -146.7
+        },
+        {
+          "name": "Hardik Pandya",
+          "current": 0.0,
+          "baseline": 159.1,
+          "net": -159.1
+        },
+        {
+          "name": "Brijesh Sharma",
+          "current": 0.0,
+          "baseline": 163.7,
+          "net": -163.7
+        },
+        {
+          "name": "Suryakumar Yadav",
+          "current": 0.0,
+          "baseline": 172.8,
+          "net": -172.8
+        },
+        {
+          "name": "Angkrish Raghuvanshi",
+          "current": 0.0,
+          "baseline": 180.4,
+          "net": -180.4
+        },
+        {
+          "name": "Jason Holder",
+          "current": 0.0,
+          "baseline": 199.0,
+          "net": -199.0
+        },
+        {
+          "name": "Rishabh Pant",
+          "current": 0.0,
+          "baseline": 213.9,
+          "net": -213.9
+        },
+        {
+          "name": "Tim David",
+          "current": 0.0,
+          "baseline": 220.0,
+          "net": -220.0
+        },
+        {
+          "name": "Yuzvendra Chahal",
+          "current": 0.0,
+          "baseline": 242.4,
+          "net": -242.4
+        },
+        {
+          "name": "Marco Jansen",
+          "current": 0.0,
+          "baseline": 264.0,
+          "net": -264.0
+        },
+        {
+          "name": "Jos Buttler",
+          "current": 0.0,
+          "baseline": 299.5,
+          "net": -299.5
+        },
+        {
+          "name": "Ravindra Jadeja",
+          "current": 0.0,
+          "baseline": 322.4,
+          "net": -322.4
+        },
+        {
+          "name": "Axar Patel",
+          "current": 0.0,
+          "baseline": 327.1,
+          "net": -327.1
+        },
+        {
+          "name": "Sai Sudharsan",
+          "current": 0.0,
+          "baseline": 330.9,
+          "net": -330.9
+        },
+        {
+          "name": "Shubman Gill",
+          "current": 0.0,
+          "baseline": 337.1,
+          "net": -337.1
+        },
+        {
+          "name": "Rajat Patidar",
+          "current": 0.0,
+          "baseline": 375.8,
+          "net": -375.8
         }
       ],
       "rank": 1
     },
     {
-      "team": "SRH",
-      "total": 2584.6,
+      "team": "RCB",
+      "total": -5122.5,
       "players": [
         {
-          "name": "Krunal Pandya",
-          "current": 555.4,
-          "baseline": 312.2,
-          "net": 243.2
+          "name": "Prashant Veer",
+          "current": 0.0,
+          "baseline": 8.9,
+          "net": -8.9
         },
         {
-          "name": "Dhruv Jurel",
-          "current": 408.8,
-          "baseline": 193.8,
-          "net": 215.0
+          "name": "Harpreet Brar",
+          "current": 0.0,
+          "baseline": 19.6,
+          "net": -19.6
         },
         {
-          "name": "Ishan Kishan",
-          "current": 647.6,
-          "baseline": 446.6,
-          "net": 201.0
+          "name": "Trent Boult",
+          "current": 0.0,
+          "baseline": 83.1,
+          "net": -83.1
         },
         {
-          "name": "Mitchell Marsh",
-          "current": 581.0,
-          "baseline": 399.9,
-          "net": 181.1
+          "name": "Romario Shepherd",
+          "current": 0.0,
+          "baseline": 87.8,
+          "net": -87.8
         },
         {
-          "name": "Washington Sundar",
-          "current": 360.0,
-          "baseline": 184.9,
-          "net": 175.1
+          "name": "Finn Allen",
+          "current": 0.0,
+          "baseline": 110.4,
+          "net": -110.4
         },
         {
-          "name": "Will Jacks",
-          "current": 201.6,
-          "baseline": 50.2,
-          "net": 151.4
+          "name": "T Natarajan",
+          "current": 0.0,
+          "baseline": 134.0,
+          "net": -134.0
         },
         {
-          "name": "Praful Hinge",
-          "current": 304.4,
-          "baseline": 159.2,
-          "net": 145.2
+          "name": "Ajinkya Rahane",
+          "current": 0.0,
+          "baseline": 135.8,
+          "net": -135.8
         },
         {
-          "name": "Mukesh Choudhary",
-          "current": 263.6,
-          "baseline": 119.1,
-          "net": 144.5
+          "name": "Mukul Choudhary",
+          "current": 0.0,
+          "baseline": 159.5,
+          "net": -159.5
         },
         {
-          "name": "Sakib Hussain",
-          "current": 333.2,
-          "baseline": 196.5,
-          "net": 136.7
+          "name": "Phil Salt",
+          "current": 0.0,
+          "baseline": 165.3,
+          "net": -165.3
         },
         {
-          "name": "Pat Cummins",
-          "current": 298.4,
-          "baseline": 165.4,
-          "net": 133.0
+          "name": "Mukesh Kumar",
+          "current": 0.0,
+          "baseline": 175.0,
+          "net": -175.0
         },
         {
-          "name": "Kartik Sharma",
-          "current": 243.1,
-          "baseline": 123.6,
-          "net": 119.5
+          "name": "Harsh Dubey",
+          "current": 0.0,
+          "baseline": 185.7,
+          "net": -185.7
         },
         {
-          "name": "Nandre Burger",
-          "current": 368.8,
-          "baseline": 257.6,
-          "net": 111.2
+          "name": "Tilak Varma",
+          "current": 0.0,
+          "baseline": 211.7,
+          "net": -211.7
         },
         {
-          "name": "Mohammed Shami",
-          "current": 518.9,
-          "baseline": 411.0,
-          "net": 107.9
+          "name": "Rinku Singh",
+          "current": 0.0,
+          "baseline": 220.4,
+          "net": -220.4
         },
         {
-          "name": "Kuldeep Yadav",
-          "current": 277.1,
-          "baseline": 197.3,
-          "net": 79.8
+          "name": "Ravi Bishnoi",
+          "current": 0.0,
+          "baseline": 225.7,
+          "net": -225.7
         },
         {
-          "name": "Ryan Rickelton",
-          "current": 438.4,
-          "baseline": 361.8,
-          "net": 76.6
+          "name": "Shreyas Iyer",
+          "current": 0.0,
+          "baseline": 226.3,
+          "net": -226.3
         },
         {
-          "name": "Pathum Nissanka",
-          "current": 273.9,
-          "baseline": 211.9,
-          "net": 62.0
+          "name": "Josh Hazlewood",
+          "current": 0.0,
+          "baseline": 234.7,
+          "net": -234.7
         },
         {
-          "name": "Ruturaj Gaikwad",
-          "current": 215.6,
-          "baseline": 157.6,
-          "net": 58.0
+          "name": "Prasidh Krishna",
+          "current": 0.0,
+          "baseline": 243.9,
+          "net": -243.9
         },
         {
-          "name": "Jasprit Bumrah",
-          "current": 326.4,
-          "baseline": 269.1,
-          "net": 57.3
+          "name": "Cooper Connolly",
+          "current": 0.0,
+          "baseline": 252.4,
+          "net": -252.4
         },
         {
-          "name": "Jitesh Sharma",
-          "current": 43.6,
-          "baseline": -7.2,
-          "net": 50.8
+          "name": "Cameron Green",
+          "current": 0.0,
+          "baseline": 278.5,
+          "net": -278.5
         },
         {
-          "name": "Akeal Hosein",
-          "current": 221.4,
-          "baseline": 175.8,
-          "net": 45.6
+          "name": "Varun Chakravarthy",
+          "current": 0.0,
+          "baseline": 283.4,
+          "net": -283.4
         },
         {
-          "name": "Shivang Kumar",
-          "current": 235.0,
-          "baseline": 189.5,
-          "net": 45.5
+          "name": "Devdutt Padikkal",
+          "current": 0.0,
+          "baseline": 290.5,
+          "net": -290.5
         },
         {
-          "name": "Prince Yadav",
-          "current": 498.3,
-          "baseline": 468.5,
-          "net": 29.8
+          "name": "Virat Kohli",
+          "current": 0.0,
+          "baseline": 296.5,
+          "net": -296.5
         },
         {
-          "name": "Rohit Sharma",
-          "current": 239.7,
-          "baseline": 213.3,
-          "net": 26.4
+          "name": "AM Ghazanfar",
+          "current": 0.0,
+          "baseline": 317.7,
+          "net": -317.7
         },
         {
-          "name": "Shimron Hetmyer",
-          "current": 26.0,
-          "baseline": 29.6,
-          "net": -3.6
+          "name": "Prabhsimran Singh",
+          "current": 0.0,
+          "baseline": 331.9,
+          "net": -331.9
         },
         {
-          "name": "Sameer Rizvi",
-          "current": 242.4,
-          "baseline": 250.8,
-          "net": -8.4
+          "name": "Jofra Archer",
+          "current": 0.0,
+          "baseline": 443.8,
+          "net": -443.8
         }
       ],
       "rank": 2
     },
     {
-      "team": "RR",
-      "total": 2531.2,
+      "team": "SRH",
+      "total": -5538.0,
       "players": [
         {
-          "name": "Vaibhav Sooryavanshi",
-          "current": 1012.2,
-          "baseline": 499.9,
-          "net": 512.3
+          "name": "Jitesh Sharma",
+          "current": 0.0,
+          "baseline": -7.2,
+          "net": 7.2
         },
         {
-          "name": "Kagiso Rabada",
-          "current": 785.5,
-          "baseline": 492.3,
-          "net": 293.2
+          "name": "Shimron Hetmyer",
+          "current": 0.0,
+          "baseline": 29.6,
+          "net": -29.6
         },
         {
-          "name": "Sunil Narine",
-          "current": 563.7,
-          "baseline": 332.6,
-          "net": 231.1
+          "name": "Will Jacks",
+          "current": 0.0,
+          "baseline": 50.2,
+          "net": -50.2
         },
         {
-          "name": "Mohammed Siraj",
-          "current": 594.8,
-          "baseline": 375.4,
-          "net": 219.4
+          "name": "Mukesh Choudhary",
+          "current": 0.0,
+          "baseline": 119.1,
+          "net": -119.1
         },
         {
-          "name": "Rasikh Salam",
-          "current": 322.5,
-          "baseline": 125.3,
-          "net": 197.2
+          "name": "Kartik Sharma",
+          "current": 0.0,
+          "baseline": 123.6,
+          "net": -123.6
         },
         {
-          "name": "Shardul Thakur",
-          "current": 265.5,
-          "baseline": 129.5,
-          "net": 136.0
+          "name": "Ruturaj Gaikwad",
+          "current": 0.0,
+          "baseline": 157.6,
+          "net": -157.6
         },
         {
-          "name": "Riyan Parag",
-          "current": 309.0,
-          "baseline": 191.0,
-          "net": 118.0
+          "name": "Praful Hinge",
+          "current": 0.0,
+          "baseline": 159.2,
+          "net": -159.2
         },
         {
-          "name": "Ashutosh Sharma",
-          "current": 200.3,
-          "baseline": 82.8,
-          "net": 117.5
+          "name": "Pat Cummins",
+          "current": 0.0,
+          "baseline": 165.4,
+          "net": -165.4
         },
         {
-          "name": "Abhishek Sharma",
-          "current": 606.9,
-          "baseline": 494.7,
-          "net": 112.2
+          "name": "Akeal Hosein",
+          "current": 0.0,
+          "baseline": 175.8,
+          "net": -175.8
         },
         {
-          "name": "Nitish Kumar Reddy",
-          "current": 495.4,
-          "baseline": 399.1,
-          "net": 96.3
+          "name": "Washington Sundar",
+          "current": 0.0,
+          "baseline": 184.9,
+          "net": -184.9
         },
         {
-          "name": "David Miller",
-          "current": 198.8,
-          "baseline": 111.1,
-          "net": 87.7
+          "name": "Shivang Kumar",
+          "current": 0.0,
+          "baseline": 189.5,
+          "net": -189.5
         },
         {
-          "name": "Jamie Overton",
-          "current": 476.3,
-          "baseline": 405.1,
-          "net": 71.2
+          "name": "Dhruv Jurel",
+          "current": 0.0,
+          "baseline": 193.8,
+          "net": -193.8
         },
         {
-          "name": "Donovan Ferreira",
-          "current": 297.9,
-          "baseline": 228.2,
-          "net": 69.7
+          "name": "Sakib Hussain",
+          "current": 0.0,
+          "baseline": 196.5,
+          "net": -196.5
         },
         {
-          "name": "Shashank Singh",
-          "current": 225.0,
-          "baseline": 158.3,
-          "net": 66.7
+          "name": "Kuldeep Yadav",
+          "current": 0.0,
+          "baseline": 197.3,
+          "net": -197.3
         },
         {
-          "name": "Yashasvi Jaiswal",
-          "current": 343.3,
-          "baseline": 284.5,
-          "net": 58.8
+          "name": "Pathum Nissanka",
+          "current": 0.0,
+          "baseline": 211.9,
+          "net": -211.9
         },
         {
-          "name": "Arshdeep Singh",
-          "current": 382.6,
-          "baseline": 328.9,
-          "net": 53.7
+          "name": "Rohit Sharma",
+          "current": 0.0,
+          "baseline": 213.3,
+          "net": -213.3
         },
         {
-          "name": "Mayank Yadav",
-          "current": 10.2,
-          "baseline": -30.5,
-          "net": 40.7
+          "name": "Sameer Rizvi",
+          "current": 0.0,
+          "baseline": 250.8,
+          "net": -250.8
         },
         {
-          "name": "Suyash Sharma",
-          "current": 221.8,
-          "baseline": 182.6,
-          "net": 39.2
+          "name": "Nandre Burger",
+          "current": 0.0,
+          "baseline": 257.6,
+          "net": -257.6
         },
         {
-          "name": "Priyansh Arya",
-          "current": 398.0,
-          "baseline": 376.8,
-          "net": 21.2
+          "name": "Jasprit Bumrah",
+          "current": 0.0,
+          "baseline": 269.1,
+          "net": -269.1
         },
         {
-          "name": "Vijaykumar Vyshak",
-          "current": 188.5,
-          "baseline": 173.1,
-          "net": 15.4
+          "name": "Krunal Pandya",
+          "current": 0.0,
+          "baseline": 312.2,
+          "net": -312.2
         },
         {
-          "name": "Xavier Bartlett",
-          "current": 153.2,
-          "baseline": 140.8,
-          "net": 12.4
+          "name": "Ryan Rickelton",
+          "current": 0.0,
+          "baseline": 361.8,
+          "net": -361.8
         },
         {
-          "name": "Nehal Wadhera",
-          "current": 1.5,
-          "baseline": 1.5,
-          "net": 0.0
+          "name": "Mitchell Marsh",
+          "current": 0.0,
+          "baseline": 399.9,
+          "net": -399.9
         },
         {
-          "name": "Ashok Sharma",
-          "current": 102.8,
-          "baseline": 102.8,
-          "net": 0.0
+          "name": "Mohammed Shami",
+          "current": 0.0,
+          "baseline": 411.0,
+          "net": -411.0
         },
         {
-          "name": "Shubham Dubey",
-          "current": 55.4,
-          "baseline": 64.1,
-          "net": -8.7
+          "name": "Ishan Kishan",
+          "current": 0.0,
+          "baseline": 446.6,
+          "net": -446.6
         },
         {
-          "name": "Tristan Stubbs",
-          "current": 182.0,
-          "baseline": 212.0,
-          "net": -30.0
+          "name": "Prince Yadav",
+          "current": 0.0,
+          "baseline": 468.5,
+          "net": -468.5
         }
       ],
       "rank": 3
     },
     {
-      "team": "RCB",
-      "total": 2185.1,
-      "players": [
-        {
-          "name": "Jofra Archer",
-          "current": 763.6,
-          "baseline": 443.8,
-          "net": 319.8
-        },
-        {
-          "name": "Virat Kohli",
-          "current": 602.6,
-          "baseline": 296.5,
-          "net": 306.1
-        },
-        {
-          "name": "Finn Allen",
-          "current": 414.5,
-          "baseline": 110.4,
-          "net": 304.1
-        },
-        {
-          "name": "Cameron Green",
-          "current": 440.4,
-          "baseline": 278.5,
-          "net": 161.9
-        },
-        {
-          "name": "Tilak Varma",
-          "current": 356.6,
-          "baseline": 211.7,
-          "net": 144.9
-        },
-        {
-          "name": "Josh Hazlewood",
-          "current": 378.6,
-          "baseline": 234.7,
-          "net": 143.9
-        },
-        {
-          "name": "Devdutt Padikkal",
-          "current": 417.5,
-          "baseline": 290.5,
-          "net": 127.0
-        },
-        {
-          "name": "Shreyas Iyer",
-          "current": 343.9,
-          "baseline": 226.3,
-          "net": 117.6
-        },
-        {
-          "name": "Ajinkya Rahane",
-          "current": 243.4,
-          "baseline": 135.8,
-          "net": 107.6
-        },
-        {
-          "name": "Prabhsimran Singh",
-          "current": 432.9,
-          "baseline": 331.9,
-          "net": 101.0
-        },
-        {
-          "name": "Prasidh Krishna",
-          "current": 313.7,
-          "baseline": 243.9,
-          "net": 69.8
-        },
-        {
-          "name": "Varun Chakravarthy",
-          "current": 337.7,
-          "baseline": 283.4,
-          "net": 54.3
-        },
-        {
-          "name": "Rinku Singh",
-          "current": 268.5,
-          "baseline": 220.4,
-          "net": 48.1
-        },
-        {
-          "name": "Cooper Connolly",
-          "current": 297.2,
-          "baseline": 252.4,
-          "net": 44.8
-        },
-        {
-          "name": "Romario Shepherd",
-          "current": 128.5,
-          "baseline": 87.8,
-          "net": 40.7
-        },
-        {
-          "name": "AM Ghazanfar",
-          "current": 351.1,
-          "baseline": 317.7,
-          "net": 33.4
-        },
-        {
-          "name": "Harpreet Brar",
-          "current": 50.0,
-          "baseline": 19.6,
-          "net": 30.4
-        },
-        {
-          "name": "Mukesh Kumar",
-          "current": 196.8,
-          "baseline": 175.0,
-          "net": 21.8
-        },
-        {
-          "name": "Prashant Veer",
-          "current": 15.8,
-          "baseline": 8.9,
-          "net": 6.9
-        },
-        {
-          "name": "Mukul Choudhary",
-          "current": 160.5,
-          "baseline": 159.5,
-          "net": 1.0
-        },
-        {
-          "name": "Phil Salt",
-          "current": 165.3,
-          "baseline": 165.3,
-          "net": 0.0
-        },
-        {
-          "name": "Ravi Bishnoi",
-          "current": 225.7,
-          "baseline": 225.7,
-          "net": 0.0
-        },
-        {
-          "name": "Harsh Dubey",
-          "current": 185.7,
-          "baseline": 185.7,
-          "net": 0.0
-        },
-        {
-          "name": "Trent Boult",
-          "current": 83.1,
-          "baseline": 83.1,
-          "net": 0.0
-        },
-        {
-          "name": "T Natarajan",
-          "current": 134.0,
-          "baseline": 134.0,
-          "net": 0.0
-        }
-      ],
-      "rank": 4
-    },
-    {
       "team": "CSK",
-      "total": 2160.9,
+      "total": -5651.0,
       "players": [
-        {
-          "name": "Bhuvneshwar Kumar",
-          "current": 791.4,
-          "baseline": 433.9,
-          "net": 357.5
-        },
-        {
-          "name": "Deepak Chahar",
-          "current": 231.3,
-          "baseline": 36.7,
-          "net": 194.6
-        },
-        {
-          "name": "Rashid Khan",
-          "current": 474.7,
-          "baseline": 300.9,
-          "net": 173.8
-        },
-        {
-          "name": "Lungi Ngidi",
-          "current": 440.2,
-          "baseline": 272.8,
-          "net": 167.4
-        },
-        {
-          "name": "Kartik Tyagi",
-          "current": 426.6,
-          "baseline": 270.6,
-          "net": 156.0
-        },
-        {
-          "name": "KL Rahul",
-          "current": 544.7,
-          "baseline": 393.6,
-          "net": 151.1
-        },
-        {
-          "name": "Heinrich Klaasen",
-          "current": 520.6,
-          "baseline": 373.4,
-          "net": 147.2
-        },
-        {
-          "name": "Noor Ahmad",
-          "current": 410.5,
-          "baseline": 281.7,
-          "net": 128.8
-        },
-        {
-          "name": "Eshan Malinga",
-          "current": 516.0,
-          "baseline": 397.7,
-          "net": 118.3
-        },
-        {
-          "name": "Urvil Patel",
-          "current": 163.3,
-          "baseline": 56.3,
-          "net": 107.0
-        },
-        {
-          "name": "Rahul Tewatia",
-          "current": 135.4,
-          "baseline": 43.3,
-          "net": 92.1
-        },
-        {
-          "name": "Sanju Samson",
-          "current": 552.8,
-          "baseline": 483.2,
-          "net": 69.6
-        },
-        {
-          "name": "Rovman Powell",
-          "current": 162.0,
-          "baseline": 98.2,
-          "net": 63.8
-        },
-        {
-          "name": "Naman Dhir",
-          "current": 273.4,
-          "baseline": 212.2,
-          "net": 61.2
-        },
-        {
-          "name": "Travis Head",
-          "current": 376.9,
-          "baseline": 317.1,
-          "net": 59.8
-        },
-        {
-          "name": "Anshul Kamboj",
-          "current": 422.9,
-          "baseline": 371.9,
-          "net": 51.0
-        },
-        {
-          "name": "Mohsin Khan",
-          "current": 362.0,
-          "baseline": 317.8,
-          "net": 44.2
-        },
-        {
-          "name": "Avesh Khan",
-          "current": 126.5,
-          "baseline": 97.9,
-          "net": 28.6
-        },
-        {
-          "name": "Vaibhav Arora",
-          "current": 246.4,
-          "baseline": 235.5,
-          "net": 10.9
-        },
         {
           "name": "MS Dhoni",
           "current": 0.0,
@@ -754,34 +483,305 @@
           "net": 0.0
         },
         {
-          "name": "Sarfaraz Khan",
-          "current": 208.3,
-          "baseline": 208.3,
-          "net": 0.0
+          "name": "Deepak Chahar",
+          "current": 0.0,
+          "baseline": 36.7,
+          "net": -36.7
+        },
+        {
+          "name": "Rahul Tewatia",
+          "current": 0.0,
+          "baseline": 43.3,
+          "net": -43.3
         },
         {
           "name": "Aniket Verma",
-          "current": 54.1,
+          "current": 0.0,
           "baseline": 54.1,
-          "net": 0.0
+          "net": -54.1
         },
         {
-          "name": "Nitish Rana",
-          "current": 159.5,
-          "baseline": 161.3,
-          "net": -1.8
+          "name": "Urvil Patel",
+          "current": 0.0,
+          "baseline": 56.3,
+          "net": -56.3
         },
         {
           "name": "Sandeep Sharma",
-          "current": 75.6,
+          "current": 0.0,
           "baseline": 82.3,
-          "net": -6.7
+          "net": -82.3
+        },
+        {
+          "name": "Avesh Khan",
+          "current": 0.0,
+          "baseline": 97.9,
+          "net": -97.9
+        },
+        {
+          "name": "Rovman Powell",
+          "current": 0.0,
+          "baseline": 98.2,
+          "net": -98.2
         },
         {
           "name": "Aiden Markram",
-          "current": 136.8,
+          "current": 0.0,
           "baseline": 150.3,
-          "net": -13.5
+          "net": -150.3
+        },
+        {
+          "name": "Nitish Rana",
+          "current": 0.0,
+          "baseline": 161.3,
+          "net": -161.3
+        },
+        {
+          "name": "Sarfaraz Khan",
+          "current": 0.0,
+          "baseline": 208.3,
+          "net": -208.3
+        },
+        {
+          "name": "Naman Dhir",
+          "current": 0.0,
+          "baseline": 212.2,
+          "net": -212.2
+        },
+        {
+          "name": "Vaibhav Arora",
+          "current": 0.0,
+          "baseline": 235.5,
+          "net": -235.5
+        },
+        {
+          "name": "Kartik Tyagi",
+          "current": 0.0,
+          "baseline": 270.6,
+          "net": -270.6
+        },
+        {
+          "name": "Lungi Ngidi",
+          "current": 0.0,
+          "baseline": 272.8,
+          "net": -272.8
+        },
+        {
+          "name": "Noor Ahmad",
+          "current": 0.0,
+          "baseline": 281.7,
+          "net": -281.7
+        },
+        {
+          "name": "Rashid Khan",
+          "current": 0.0,
+          "baseline": 300.9,
+          "net": -300.9
+        },
+        {
+          "name": "Travis Head",
+          "current": 0.0,
+          "baseline": 317.1,
+          "net": -317.1
+        },
+        {
+          "name": "Mohsin Khan",
+          "current": 0.0,
+          "baseline": 317.8,
+          "net": -317.8
+        },
+        {
+          "name": "Anshul Kamboj",
+          "current": 0.0,
+          "baseline": 371.9,
+          "net": -371.9
+        },
+        {
+          "name": "Heinrich Klaasen",
+          "current": 0.0,
+          "baseline": 373.4,
+          "net": -373.4
+        },
+        {
+          "name": "KL Rahul",
+          "current": 0.0,
+          "baseline": 393.6,
+          "net": -393.6
+        },
+        {
+          "name": "Eshan Malinga",
+          "current": 0.0,
+          "baseline": 397.7,
+          "net": -397.7
+        },
+        {
+          "name": "Bhuvneshwar Kumar",
+          "current": 0.0,
+          "baseline": 433.9,
+          "net": -433.9
+        },
+        {
+          "name": "Sanju Samson",
+          "current": 0.0,
+          "baseline": 483.2,
+          "net": -483.2
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "team": "RR",
+      "total": -5861.9,
+      "players": [
+        {
+          "name": "Mayank Yadav",
+          "current": 0.0,
+          "baseline": -30.5,
+          "net": 30.5
+        },
+        {
+          "name": "Nehal Wadhera",
+          "current": 0.0,
+          "baseline": 1.5,
+          "net": -1.5
+        },
+        {
+          "name": "Shubham Dubey",
+          "current": 0.0,
+          "baseline": 64.1,
+          "net": -64.1
+        },
+        {
+          "name": "Ashutosh Sharma",
+          "current": 0.0,
+          "baseline": 82.8,
+          "net": -82.8
+        },
+        {
+          "name": "Ashok Sharma",
+          "current": 0.0,
+          "baseline": 102.8,
+          "net": -102.8
+        },
+        {
+          "name": "David Miller",
+          "current": 0.0,
+          "baseline": 111.1,
+          "net": -111.1
+        },
+        {
+          "name": "Rasikh Salam",
+          "current": 0.0,
+          "baseline": 125.3,
+          "net": -125.3
+        },
+        {
+          "name": "Shardul Thakur",
+          "current": 0.0,
+          "baseline": 129.5,
+          "net": -129.5
+        },
+        {
+          "name": "Xavier Bartlett",
+          "current": 0.0,
+          "baseline": 140.8,
+          "net": -140.8
+        },
+        {
+          "name": "Shashank Singh",
+          "current": 0.0,
+          "baseline": 158.3,
+          "net": -158.3
+        },
+        {
+          "name": "Vijaykumar Vyshak",
+          "current": 0.0,
+          "baseline": 173.1,
+          "net": -173.1
+        },
+        {
+          "name": "Suyash Sharma",
+          "current": 0.0,
+          "baseline": 182.6,
+          "net": -182.6
+        },
+        {
+          "name": "Riyan Parag",
+          "current": 0.0,
+          "baseline": 191.0,
+          "net": -191.0
+        },
+        {
+          "name": "Tristan Stubbs",
+          "current": 0.0,
+          "baseline": 212.0,
+          "net": -212.0
+        },
+        {
+          "name": "Donovan Ferreira",
+          "current": 0.0,
+          "baseline": 228.2,
+          "net": -228.2
+        },
+        {
+          "name": "Yashasvi Jaiswal",
+          "current": 0.0,
+          "baseline": 284.5,
+          "net": -284.5
+        },
+        {
+          "name": "Arshdeep Singh",
+          "current": 0.0,
+          "baseline": 328.9,
+          "net": -328.9
+        },
+        {
+          "name": "Sunil Narine",
+          "current": 0.0,
+          "baseline": 332.6,
+          "net": -332.6
+        },
+        {
+          "name": "Mohammed Siraj",
+          "current": 0.0,
+          "baseline": 375.4,
+          "net": -375.4
+        },
+        {
+          "name": "Priyansh Arya",
+          "current": 0.0,
+          "baseline": 376.8,
+          "net": -376.8
+        },
+        {
+          "name": "Nitish Kumar Reddy",
+          "current": 0.0,
+          "baseline": 399.1,
+          "net": -399.1
+        },
+        {
+          "name": "Jamie Overton",
+          "current": 0.0,
+          "baseline": 405.1,
+          "net": -405.1
+        },
+        {
+          "name": "Kagiso Rabada",
+          "current": 0.0,
+          "baseline": 492.3,
+          "net": -492.3
+        },
+        {
+          "name": "Abhishek Sharma",
+          "current": 0.0,
+          "baseline": 494.7,
+          "net": -494.7
+        },
+        {
+          "name": "Vaibhav Sooryavanshi",
+          "current": 0.0,
+          "baseline": 499.9,
+          "net": -499.9
         }
       ],
       "rank": 5
